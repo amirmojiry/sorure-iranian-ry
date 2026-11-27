@@ -26,7 +26,7 @@ event_gallery:
   - src: "img/events/friendly-gathering-november-2026-01.webp"
     alt: "Ryhmäkeskustelu Sorure-yhdistyksen vuoden 2027 suunnitelmista kahvilassa osoitteessa Korsholmanpuistikko 44"
   - src: "img/events/friendly-gathering-november-2026-02.webp"
-    alt: "Osallistujia juttelemassa ja pelaamassa pitkän pöydän ��äärellä yhteisessä tapaamisessa"
+    alt: "Osallistujia juttelemassa ja pelaamassa pitkän pöydän ääressä yhteisessä tapaamisessa"
   - src: "img/events/friendly-gathering-november-2026-03.webp"
     alt: "Näkymä kahvilan saliin ja pöytiin Sorure-yhdistyksen tapaamisessa Vaasassa"
   - src: "img/events/friendly-gathering-november-2026-04.webp"
