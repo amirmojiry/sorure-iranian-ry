@@ -20,6 +20,7 @@ Whenever a request says **add, announce, publish, update, document or recap an a
 7. **Differentiate announcements and reports.** Future activities must be described in the future tense and must not be presented as completed; past activities must be based on actual evidence, not earlier publicity promises. Keep the original slug when converting an announcement into a recap.
 8. **Respect the user's editorial preference:** friendly, concise, inclusive language without unnecessary formalism. Default to no emojis in WhatsApp/Telegram/Facebook event copy unless asked. Facebook multilingual blocks use `===` as separators and must be short enough not to truncate.
 9. **Check the build and delivery.** Run `python3 scripts/validate_content.py`, `hugo --gc --minify --cleanDestinationDir` and `python3 scripts/verify_generated_site.py` where supported, and check GitHub Actions deployment and published pages. Do not report a live URL as verified until it loads.
+10. **Do not publish attendance numbers.** From 27 November 2026 onward, website texts (event pages and blog posts, in all three languages, including titles, descriptions and image alt text) must not state how many people attended or give a breakdown of participants (for example "23 participants" or "12 men, 7 women and 4 children"). Record actual attendance only in the private Google Sheet. This rule overrides any guidance in `docs/EVENT_WORKFLOW.md` that allows publishing aggregate attendance.
 
 ## Where things live
 

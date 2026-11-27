@@ -4,7 +4,7 @@ description: "A friendly get-together to meet the association, look back at past
 slug: "friendly-gathering-november-2026"
 date: "2026-11-26T12:00:00+02:00"
 publishDate: "2026-11-26T20:00:00+02:00"
-lastmod: "2026-11-26T20:00:00+02:00"
+lastmod: "2026-11-27T12:00:00+02:00"
 event_date: "2026-11-26"
 event_date_label: "26 November 2026"
 date_precision: "exact"
@@ -25,7 +25,7 @@ osterbotten: "https://events.osterbotten.fi/evenemang/visa/62004"
 
 {{< event-meta >}}
 
-On Thursday 26 November 2026, from 17:00 to 19:00, members and friends of Sorure got together at the café at Korsholmanpuistikko 44 in Vaasa. 23 people joined us: 12 men, 7 women and 4 children.
+On Thursday 26 November 2026, from 17:00 to 19:00, members and friends of Sorure got together at the café at Korsholmanpuistikko 44 in Vaasa.
 
 We introduced Sorure Iranian ry and looked back at our past activities and events. We talked about membership and ways to support the association, and invited everyone to help plan and run future events as volunteers. We also collected ideas for upcoming activities and for current grant calls and future funding opportunities.
 

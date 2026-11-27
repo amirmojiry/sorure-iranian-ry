@@ -4,7 +4,7 @@ description: "Rento tapaaminen, jossa tutustuttiin yhdistykseen, muisteltiin aie
 slug: "friendly-gathering-november-2026"
 date: "2026-11-26T12:00:00+02:00"
 publishDate: "2026-11-26T20:00:00+02:00"
-lastmod: "2026-11-26T20:00:00+02:00"
+lastmod: "2026-11-27T12:00:00+02:00"
 event_date: "2026-11-26"
 event_date_label: "26. marraskuuta 2026"
 date_precision: "exact"
@@ -25,7 +25,7 @@ osterbotten: "https://events.osterbotten.fi/evenemang/visa/62004"
 
 {{< event-meta >}}
 
-Torstaina 26.11.2026 klo 17–19 Sorure Iranian ry:n jäsenet ja ystävät kokoontuivat kahvilaan osoitteessa Korsholmanpuistikko 44, Vaasa. Mukana oli 23 osallistujaa: 12 miestä, 7 naista ja 4 lasta.
+Torstaina 26.11.2026 klo 17–19 Sorure Iranian ry:n jäsenet ja ystävät kokoontuivat kahvilaan osoitteessa Korsholmanpuistikko 44, Vaasa.
 
 Esittelimme yhdistyksen ja kävimme läpi aiempia toimintojamme ja tapahtumiamme. Kerroimme jäsenyydestä ja tavoista tukea yhdistystä sekä kutsuimme kaikki mukaan vapaaehtoisiksi suunnittelemaan ja toteuttamaan tulevia tapahtumia. Lisäksi keräsimme ideoita tuleviin tapahtumiin sekä käynnissä oleviin avustushakuihin ja tuleviin rahoitusmahdollisuuksiin.
 
