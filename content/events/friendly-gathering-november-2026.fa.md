@@ -21,6 +21,16 @@ venue: "Kahvila, Korsholmanpuistikko 44, Vaasa"
 vaasa: "https://www.vaasa.fi/en/events/friendly-gathering-for-iranians-in-vaasa-3/"
 lahella: "https://www.lahella.fi/en-GB/activities/216286147788"
 osterbotten: "https://events.osterbotten.fi/evenemang/visa/62004"
+cover_image: "img/events/friendly-gathering-november-2026-01.webp"
+event_gallery:
+  - src: "img/events/friendly-gathering-november-2026-01.webp"
+    alt: "گفت‌وگوی گروهی دربارهٔ برنامه‌های ۲۰۲۷ انجمن سرور در کافهٔ Korsholmanpuistikko 44"
+  - src: "img/events/friendly-gathering-november-2026-02.webp"
+    alt: "شرکت‌کنندگان دور میز در حال گپ و بازی در دورهمی دوستانهٔ انجمن"
+  - src: "img/events/friendly-gathering-november-2026-03.webp"
+    alt: "نمایی از سالن کافه و میزهای دورهمی دوستانهٔ انجمن در واسا"
+  - src: "img/events/friendly-gathering-november-2026-04.webp"
+    alt: "پذیرایی دورهمی با ساندویچ، انگور، بیسکویت و چای و قهوه"
 ---
 
 {{< event-meta >}}

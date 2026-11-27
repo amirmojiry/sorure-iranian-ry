@@ -21,6 +21,16 @@ venue: "Kahvila, Korsholmanpuistikko 44, Vaasa"
 vaasa: "https://www.vaasa.fi/en/events/friendly-gathering-for-iranians-in-vaasa-3/"
 lahella: "https://www.lahella.fi/en-GB/activities/216286147788"
 osterbotten: "https://events.osterbotten.fi/evenemang/visa/62004"
+cover_image: "img/events/friendly-gathering-november-2026-01.webp"
+event_gallery:
+  - src: "img/events/friendly-gathering-november-2026-01.webp"
+    alt: "Group discussion about Sorure's 2027 plans in the café at Korsholmanpuistikko 44"
+  - src: "img/events/friendly-gathering-november-2026-02.webp"
+    alt: "Participants chatting and playing at a long table during the friendly gathering"
+  - src: "img/events/friendly-gathering-november-2026-03.webp"
+    alt: "View of the café room and tables during Sorure's friendly gathering in Vaasa"
+  - src: "img/events/friendly-gathering-november-2026-04.webp"
+    alt: "Refreshments at the gathering: sandwiches, grapes, biscuits, tea and coffee"
 ---
 
 {{< event-meta >}}
