@@ -132,6 +132,10 @@ blog:
       en: "Vaasa"
       fi: "Vaasa"
       fa: "واسا"
+    jobs:
+      en: "Jobs"
+      fi: "Työpaikat"
+      fa: "کار"
     iranian-community:
       en: "Iranian community"
       fi: "Iranilainen yhteisö"
