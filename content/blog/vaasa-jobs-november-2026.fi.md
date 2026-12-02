@@ -1,9 +1,9 @@
 ---
 title: "Julkaistut työpaikkailmoitukset marraskuussa 2026"
 description: "881 yhdistyksen julkaisemaa työpaikkailmoitusta 31.10.–30.11.2026: kieli, paikka, ala ja työnantaja."
-date: "2026-12-02T12:00:00+02:00"
-publishDate: "2026-12-02T12:00:00+02:00"
-lastmod: "2026-12-02T12:00:00+02:00"
+date: "2026-12-02T01:00:00+02:00"
+publishDate: "2026-12-02T01:00:00+02:00"
+lastmod: "2026-12-02T01:00:00+02:00"
 showDate: false
 showAuthor: false
 showReadingTime: false
