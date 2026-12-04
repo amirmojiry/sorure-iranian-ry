@@ -1,0 +1,149 @@
+{
+  "total": 881,
+  "fields": [
+    250,
+    119,
+    75,
+    59,
+    46,
+    34,
+    32,
+    23,
+    22,
+    221
+  ],
+  "requirements": [
+    265,
+    78,
+    26,
+    120,
+    392
+  ],
+  "cities": [
+    {
+      "name": "Vaasa",
+      "count": 569,
+      "x": 125,
+      "y": 265,
+      "r": 43,
+      "tx": 60,
+      "ty": 350
+    },
+    {
+      "name": "Mustasaari",
+      "count": 48,
+      "x": 138,
+      "y": 250,
+      "r": 12.49,
+      "tx": 65,
+      "ty": 190
+    },
+    {
+      "name": "Seinäjoki",
+      "count": 52,
+      "x": 329,
+      "y": 354,
+      "r": 13,
+      "tx": 330,
+      "ty": 415
+    },
+    {
+      "name": "Pietarsaari",
+      "count": 36,
+      "x": 306,
+      "y": 84,
+      "r": 10.82,
+      "tx": 306,
+      "ty": 40
+    }
+  ],
+  "translations": {
+    "fa": {
+      "map": "نقشهٔ فرصت‌های به‌اشتراک‌گذاشته‌شده",
+      "mapNote": "نمای شماتیکِ موقعیت نسبی مرکز چهار شهر پرتکرار؛ اندازهٔ دایره متناسب با تعداد آگهی‌هاست. این تصویر مرز شهرداری‌ها یا نشانی محل کار نیست. ۱۷۶ آگهیِ دیگر در شهرهای دیگر بوده‌اند و روی نقشه جانمایی نشده‌اند.",
+      "fields": "کدام حوزه‌ها سهم بیشتری داشتند؟",
+      "lang": "شرط زبان در آگهی‌ها",
+      "langNote": "مبنای درصدها: ۸۸۱ آگهی. «سایر یا نامشخص» به معنی بدون نیاز به زبان نیست.",
+      "count": "آگهی",
+      "other": "سایر شهرها",
+      "north": "شمال",
+      "fieldNames": [
+        "صنعت و مهندسی",
+        "سلامت و مراقبت",
+        "فروش و خدمات مشتریان",
+        "آموزش",
+        "اداری و مالی",
+        "حمل‌ونقل و انبار",
+        "رستوران و گردشگری",
+        "نظافت و خدمات",
+        "فناوری اطلاعات",
+        "سایر"
+      ],
+      "langNames": [
+        "فقط فنلاندی",
+        "فقط انگلیسی",
+        "فقط سوئدی",
+        "فنلاندی و سوئدی",
+        "سایر یا نامشخص"
+      ]
+    },
+    "en": {
+      "map": "Where the shared opportunities were",
+      "mapNote": "Schematic showing the relative positions of four frequently listed town centres. Circle area represents the number of ads, not municipal boundaries or workplace addresses. Another 176 ads were in other municipalities and are not plotted.",
+      "fields": "Which fields had the largest shares?",
+      "lang": "Language requirements at a glance",
+      "langNote": "Percentages are out of 881 ads. “Other or unknown” does not mean no language skills were required.",
+      "count": "ads",
+      "other": "Other municipalities",
+      "north": "North",
+      "fieldNames": [
+        "Industry and engineering",
+        "Health and care",
+        "Sales and customer service",
+        "Education",
+        "Administration and finance",
+        "Transport and warehousing",
+        "Restaurants and tourism",
+        "Cleaning and services",
+        "Information technology",
+        "Other"
+      ],
+      "langNames": [
+        "Finnish only",
+        "English only",
+        "Swedish only",
+        "Finnish and Swedish",
+        "Other or unknown"
+      ]
+    },
+    "fi": {
+      "map": "Missä jaetut työpaikat sijaitsivat?",
+      "mapNote": "Kaaviokartta näyttää neljän yleisen paikkakunnan keskustojen suhteelliset sijainnit. Ympyrän pinta-ala kuvaa ilmoitusmäärää, ei kunnan rajoja tai työpaikan osoitetta. Muissa kunnissa oli lisäksi 176 ilmoitusta, joita ei ole sijoitettu kartalle.",
+      "fields": "Millä aloilla oli eniten ilmoituksia?",
+      "lang": "Kielivaatimukset yhdellä silmäyksellä",
+      "langNote": "Prosentit on laskettu 881 ilmoituksesta. ”Muu tai tuntematon” ei tarkoita, ettei kielitaitoa tarvittu.",
+      "count": "ilmoitusta",
+      "other": "Muut kunnat",
+      "north": "Pohjoinen",
+      "fieldNames": [
+        "Teollisuus ja suunnittelu",
+        "Terveys ja hoiva",
+        "Myynti ja asiakaspalvelu",
+        "Koulutus",
+        "Hallinto ja talous",
+        "Kuljetus ja varasto",
+        "Ravintola ja matkailu",
+        "Siivous ja palvelut",
+        "Tietotekniikka",
+        "Muu"
+      ],
+      "langNames": [
+        "Vain suomi",
+        "Vain englanti",
+        "Vain ruotsi",
+        "Suomi ja ruotsi",
+        "Muu tai tuntematon"
+      ]
+    }
+  }
+}

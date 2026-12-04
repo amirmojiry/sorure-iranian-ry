@@ -1,0 +1,42 @@
+{{- $d := site.Data.vaasa_jobs_november_2026 -}}
+{{- $t := index $d.translations .Page.Lang -}}
+{{- $mode := .Get 0 -}}
+<figure class="jobs-chart jobs-{{ $mode }}" lang="{{ .Page.Lang }}">
+{{ if eq $mode "map" }}
+  <figcaption><strong>{{ $t.map }}</strong></figcaption>
+  <svg class="jobs-map" viewBox="0 0 460 460" role="img" aria-labelledby="jobs-map-title-{{ .Page.Lang }} jobs-map-desc-{{ .Page.Lang }}" direction="ltr">
+    <title id="jobs-map-title-{{ .Page.Lang }}">{{ $t.map }}</title>
+    <desc id="jobs-map-desc-{{ .Page.Lang }}">{{ $t.mapNote }} Vaasa: 569; Mustasaari: 48; Seinäjoki: 52; Pietarsaari: 36.</desc>
+    <defs><pattern id="jobs-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-opacity=".08"/></pattern></defs>
+    <rect width="460" height="460" rx="20" fill="url(#jobs-grid)"/>
+    <path d="M420 80V30m-7 10 7-10 7 10" fill="none" stroke="currentColor" stroke-width="2"/>
+    <text x="420" y="105" text-anchor="middle" class="jobs-north">{{ $t.north }}</text>
+    {{ range $d.cities }}
+    <path d="M{{ .x }} {{ .y }} L{{ .tx }} {{ sub .ty 10 }}" stroke="currentColor" stroke-opacity=".4" fill="none"/>
+    <circle cx="{{ .x }}" cy="{{ .y }}" r="{{ .r }}" fill="#16828b" fill-opacity=".7" stroke="#0b5059" stroke-width="2"><title>{{ .name }}: {{ .count }}</title></circle>
+    <circle cx="{{ .x }}" cy="{{ .y }}" r="3" fill="white"/>
+    <text x="{{ .tx }}" y="{{ .ty }}" text-anchor="middle" class="jobs-city">{{ .name }}</text>
+    <text x="{{ .tx }}" y="{{ add .ty 23 }}" text-anchor="middle" class="jobs-city-count">{{ .count }}</text>
+    {{ end }}
+  </svg>
+  <ul class="jobs-city-list">
+  {{ range $d.cities }}<li><span dir="ltr">{{ .name }}</span><strong>{{ .count }} <small>({{ printf "%.1f" (mul (div (float .count) 881) 100) }}%)</small></strong></li>{{ end }}
+  <li><span>{{ $t.other }}</span><strong>176 <small>(20.0%)</small></strong></li>
+  </ul>
+  <p class="jobs-note">{{ $t.mapNote }}</p>
+{{ else }}
+  {{- $values := $d.fields -}}{{- $names := $t.fieldNames -}}{{- $max := 250 -}}
+  {{ if eq $mode "languages" }}{{ $values = $d.requirements }}{{ $names = $t.langNames }}{{ $max = 392 }}{{ end }}
+  <figcaption><strong>{{ if eq $mode "languages" }}{{ $t.lang }}{{ else }}{{ $t.fields }}{{ end }}</strong></figcaption>
+  <div class="jobs-bars">
+  {{ range $i, $value := $values }}
+    <div class="jobs-bar-row">
+      <span>{{ index $names $i }}</span>
+      <strong>{{ $value }} <small dir="ltr">({{ printf "%.1f" (mul (div (float $value) 881) 100) }}%)</small></strong>
+      <div class="jobs-track" aria-hidden="true"><span style="width:{{ mul (div (float $value) $max) 100 }}%" class="{{ if eq $i (sub (len $values) 1) }}jobs-other{{ end }}"></span></div>
+    </div>
+  {{ end }}
+  </div>
+  {{ if eq $mode "languages" }}<p class="jobs-note">{{ $t.langNote }}</p>{{ end }}
+{{ end }}
+</figure>
