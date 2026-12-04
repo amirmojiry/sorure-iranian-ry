@@ -1,9 +1,9 @@
 ---
-title: "Julkaistut työpaikkailmoitukset marraskuussa 2026"
-description: "881 yhdistyksen julkaisemaa työpaikkailmoitusta 31.10.–30.11.2026: kieli, paikka, ala ja työnantaja."
+title: "Vaasan työpaikkaraportti, marraskuu 2026"
+description: "Mitä 881 työpaikkailmoitusta kertovat? Katso kartalta ja kaavioista, missä töitä oli tarjolla, millä aloilla ja millä kielivaatimuksilla."
 date: "2026-12-02T01:00:00+02:00"
 publishDate: "2026-12-02T01:00:00+02:00"
-lastmod: "2026-12-02T01:00:00+02:00"
+lastmod: "2026-12-04T10:00:00+02:00"
 showDate: false
 showAuthor: false
 showReadingTime: false
@@ -13,77 +13,45 @@ blogcategories: ["association-updates"]
 blogtags: ["jobs", "vaasa", "iranian-community"]
 ---
 
-**31. lokakuuta 2026 kello 18.00** ja **30. marraskuuta 2026 kello 18.00** välillä, Helsingin ajassa, yhdistys julkaisi ryhmässään **881 tarkistettua työpaikkailmoitusta**. Luku ei ole kaikki alueen avoimet paikat. Se laskee vain ilmoitukset, joiden lähetys ryhmään vahvistettiin.
+Etsitkö töitä Vaasasta tai lähikunnista? Usein ensimmäiset kysymykset ovat samat: missä paikkoja on ja mitä kieliä niissä tarvitaan? Tässä raportissa katsomme tarkemmin **881 tarkistettua työpaikkailmoitusta**, jotka jaoimme yhdistyksen ryhmässä. Kartta ja kaaviot auttavat hahmottamaan paikkoja, aloja ja kielivaatimuksia.
 
-Marraskuun 30. päivän luku päättyy kello 18.00, ei vuorokauden loppuun. Päivä, jota taulukossa ei ole, ei sisältänyt vahvistettua lähetystä tällä välillä.
+**Yhdellä silmäyksellä:** lähes kaksi kolmasosaa ilmoituksista koski Vaasaa. Teollisuus ja suunnittelu oli suurin nimetty ala 250 ilmoituksella, ja 78 ilmoituksessa vaadittiin vain englantia. Luvut kuvaavat ryhmässämme jaettuja ilmoituksia, eivät koko alueen työmarkkinoita.
 
-Näiden ilmoitusten hakupaikat on koottu kirjoitukseen [Mistä etsiä töitä Vaasasta ja lähikunnista](https://amirmojiry.github.io/sorure-iranian-ry/fi/blog/vaasa-job-search-sites-2026/).
+Tarkastelujakso on **31.10.2026 kello 18.00–30.11.2026 kello 18.00** Helsingin aikaa. Mukana ovat vain ilmoitukset, joiden lähettäminen ryhmään on vahvistettu.
 
-## Kaksi päivämäärää yhdelle ilmoitukselle
+Kaipaatko apua haun aloittamiseen? Katso myös oppaamme [Mistä etsiä töitä Vaasasta ja lähikunnista](../vaasa-job-search-sites-2026/).
 
-Jokainen ilmoitus lasketaan kerran **ryhmään lähettämisen päivän** mukaan ja kerran **ilmoituksen oman julkaisupäivän** mukaan. Molemmat summat ovat 881. Jos ilmoituksen julkaisupäivä on tämän välin ulkopuolella tai puuttuu, se lasketaan riville "Muu tai tuntematon päivä". Siinä rivissä on 212 ilmoitusta.
+## Missä ja millä aloilla töitä oli tarjolla?
 
-### Lähetys ryhmään
+{{< jobs-report "map" >}}
 
-| Päivä | Määrä |
-| --- | ---: |
-| sunnuntai 1. marraskuuta | 8 |
-| maanantai 2. marraskuuta | 18 |
-| tiistai 3. marraskuuta | 97 |
-| keskiviikko 4. marraskuuta | 75 |
-| torstai 5. marraskuuta | 53 |
-| perjantai 6. marraskuuta | 48 |
-| lauantai 7. marraskuuta | 37 |
-| sunnuntai 8. marraskuuta | 2 |
-| tiistai 10. marraskuuta | 43 |
-| keskiviikko 11. marraskuuta | 8 |
-| torstai 12. marraskuuta | 87 |
-| perjantai 13. marraskuuta | 7 |
-| lauantai 14. marraskuuta | 57 |
-| sunnuntai 15. marraskuuta | 38 |
-| tiistai 17. marraskuuta | 24 |
-| keskiviikko 18. marraskuuta | 46 |
-| torstai 19. marraskuuta | 41 |
-| perjantai 20. marraskuuta | 34 |
-| lauantai 21. marraskuuta | 32 |
-| sunnuntai 22. marraskuuta | 9 |
-| tiistai 24. marraskuuta | 33 |
-| torstai 26. marraskuuta | 15 |
-| perjantai 27. marraskuuta | 37 |
-| lauantai 28. marraskuuta | 30 |
-| maanantai 30. marraskuuta | 2 |
+Raportti näyttää neljä yleisintä kuntaa niiden alkuperäisillä nimillä. Vaasassa oli 569 ilmoitusta (64,6 %), Seinäjoella 52 (5,9 %), Mustasaaressa 48 (5,4 %) ja Pietarsaaressa 36 (4,1 %). Muut 176 vahvistettua ilmoitusta olivat saman alueen muissa kunnissa, eivätkä ne ole näillä neljällä rivillä.
 
-Vilkkaimmat lähetyspäivät olivat tiistai 3. marraskuuta (97 ilmoitusta) ja torstai 12. marraskuuta (87 ilmoitusta).
+Nimetyistä aloista teollisuus ja suunnittelu oli suurin 250 ilmoituksella. Seuraavana tuli terveys ja hoiva 119 ilmoituksella. Luokassa ”Muu” on lisäksi 221 ilmoitusta, joten mahdollisuudet eivät rajoitu suurimpiin nimettyihin aloihin.
 
-### Ilmoituksen julkaisupäivä
+{{< jobs-report "fields" >}}
 
-| Päivä | Määrä |
-| --- | ---: |
-| sunnuntai 1. marraskuuta | 2 |
-| maanantai 2. marraskuuta | 88 |
-| tiistai 3. marraskuuta | 40 |
-| keskiviikko 4. marraskuuta | 32 |
-| torstai 5. marraskuuta | 43 |
-| perjantai 6. marraskuuta | 40 |
-| lauantai 7. marraskuuta | 2 |
-| maanantai 9. marraskuuta | 14 |
-| tiistai 10. marraskuuta | 40 |
-| keskiviikko 11. marraskuuta | 56 |
-| torstai 12. marraskuuta | 42 |
-| perjantai 13. marraskuuta | 40 |
-| maanantai 16. marraskuuta | 32 |
-| tiistai 17. marraskuuta | 33 |
-| keskiviikko 18. marraskuuta | 32 |
-| torstai 19. marraskuuta | 8 |
-| perjantai 20. marraskuuta | 25 |
-| maanantai 23. marraskuuta | 36 |
-| tiistai 24. marraskuuta | 21 |
-| keskiviikko 25. marraskuuta | 11 |
-| torstai 26. marraskuuta | 14 |
-| perjantai 27. marraskuuta | 18 |
-| Muu tai tuntematon päivä | 212 |
+{{< report-details "Tarkka alajakauma" >}}
 
-## Kieli
+| Ala | Määrä | Osuus |
+| --- | ---: | ---: |
+| Teollisuus ja suunnittelu | 250 | 28,4 % |
+| Terveys ja hoiva | 119 | 13,5 % |
+| Myynti ja asiakaspalvelu | 75 | 8,5 % |
+| Koulutus | 59 | 6,7 % |
+| Hallinto ja talous | 46 | 5,2 % |
+| Kuljetus ja varasto | 34 | 3,9 % |
+| Ravintola ja matkailu | 32 | 3,6 % |
+| Siivous ja palvelut | 23 | 2,6 % |
+| Tietotekniikka | 22 | 2,5 % |
+| Muu | 221 | 25,1 % |
+
+{{< /report-details >}}
+## Mitä kieliä työpaikoissa tarvittiin?
+
+Kielivaatimus auttaa rajaamaan työnhakua. Tässä aineistossa 78 ilmoituksessa vaadittiin vain englantia. Englanninkielinen ilmoitus ei kuitenkaan vielä tarkoita, että työssä pärjää pelkällä englannilla.
+
+{{< jobs-report "languages" >}}
 
 Työn kielivaatimus on eri asia kuin ilmoituksen kieli. Prosentit lasketaan kaikista 881 ilmoituksesta.
 
@@ -91,9 +59,13 @@ Neljässä erillisessä ryhmässä 265 ilmoitusta edellytti vain suomea (30,1 %)
 
 Ilmoituksen oma kieli on erillinen. Suomeksi oli 695 ilmoitusta (78,9 %), ruotsiksi 132 (15,0 %) ja englanniksi 132 (15,0 %). Kaksikielinen ilmoitus lasketaan kumpaankin kieleensä, joten nämä kolme riviä ylittävät luvun 881.
 
-## Työnantajat
+## Mitkä työnantajanimet toistuivat?
+
+Kirjatuista nimistä Pohjanmaan hyvinvointialue oli kärjessä 56 ilmoituksella. Listalla näkyvät myös muut terveysalan toimijat, teollisuusyritykset ja henkilöstöpalveluyritykset. Poimi listalta kiinnostavia nimiä seurantaan; ilmoitusten määrä ei kerro toteutuneiden rekrytointien määrää.
 
 Mukana ovat vain nimet, joilla oli vähintään viisi vahvistettua ilmoitusta. Nimi on täsmälleen siinä muodossa kuin se oli ilmoituksessa. Jos sama organisaatio esiintyi kahdella eri kirjoitusasulla, taulukko pitää ne erillään eikä laske lukuja yhteen.
+
+{{< report-details "Koko työnantajalista" >}}
 
 | Työnantaja | Määrä | Osuus |
 | --- | ---: | ---: |
@@ -130,19 +102,84 @@ Mukana ovat vain nimet, joilla oli vähintään viisi vahvistettua ilmoitusta. N
 | Worker Henkilöstöratkaisut | 5 | 0,6 % |
 | YES Your Excellent Staff Oy | 5 | 0,6 % |
 
-## Paikka ja ala
+{{< /report-details >}}
 
-Raportti näyttää neljä yleisintä kuntaa niiden alkuperäisillä nimillä. Vaasassa oli 569 ilmoitusta (64,6 %), Seinäjoella 52 (5,9 %), Mustasaaressa 48 (5,4 %) ja Pietarsaaressa 36 (4,1 %). Muut 176 vahvistettua ilmoitusta olivat saman alueen muissa kunnissa, eivätkä ne ole näillä neljällä rivillä.
+## Milloin ilmoitukset jaettiin ryhmään?
 
-| Ala | Määrä | Osuus |
-| --- | ---: | ---: |
-| Teollisuus ja suunnittelu | 250 | 28,4 % |
-| Terveys ja hoiva | 119 | 13,5 % |
-| Myynti ja asiakaspalvelu | 75 | 8,5 % |
-| Koulutus | 59 | 6,7 % |
-| Hallinto ja talous | 46 | 5,2 % |
-| Kuljetus ja varasto | 34 | 3,9 % |
-| Ravintola ja matkailu | 32 | 3,6 % |
-| Siivous ja palvelut | 23 | 2,6 % |
-| Tietotekniikka | 22 | 2,5 % |
-| Muu | 221 | 25,1 % |
+Jokainen ilmoitus lasketaan kerran **ryhmään lähettämisen päivän** mukaan ja kerran **ilmoituksen oman julkaisupäivän** mukaan. Molemmat summat ovat 881. Jos ilmoituksen julkaisupäivä on tämän välin ulkopuolella tai puuttuu, se lasketaan riville "Muu tai tuntematon päivä". Siinä rivissä on 212 ilmoitusta.
+
+Lähetystaulukosta puuttuvina päivinä ei ollut vahvistettuja lähetyksiä tällä jaksolla. Marraskuun 30. päivän laskenta päättyy kello 18.00, ei vuorokauden lopussa.
+
+### Lähetys ryhmään
+
+{{< report-details "Päiväkohtainen lähetystaulukko" >}}
+
+| Päivä | Määrä |
+| --- | ---: |
+| sunnuntai 1. marraskuuta | 8 |
+| maanantai 2. marraskuuta | 18 |
+| tiistai 3. marraskuuta | 97 |
+| keskiviikko 4. marraskuuta | 75 |
+| torstai 5. marraskuuta | 53 |
+| perjantai 6. marraskuuta | 48 |
+| lauantai 7. marraskuuta | 37 |
+| sunnuntai 8. marraskuuta | 2 |
+| tiistai 10. marraskuuta | 43 |
+| keskiviikko 11. marraskuuta | 8 |
+| torstai 12. marraskuuta | 87 |
+| perjantai 13. marraskuuta | 7 |
+| lauantai 14. marraskuuta | 57 |
+| sunnuntai 15. marraskuuta | 38 |
+| tiistai 17. marraskuuta | 24 |
+| keskiviikko 18. marraskuuta | 46 |
+| torstai 19. marraskuuta | 41 |
+| perjantai 20. marraskuuta | 34 |
+| lauantai 21. marraskuuta | 32 |
+| sunnuntai 22. marraskuuta | 9 |
+| tiistai 24. marraskuuta | 33 |
+| torstai 26. marraskuuta | 15 |
+| perjantai 27. marraskuuta | 37 |
+| lauantai 28. marraskuuta | 30 |
+| maanantai 30. marraskuuta | 2 |
+
+{{< /report-details >}}
+
+Vilkkaimmat lähetyspäivät olivat tiistai 3. marraskuuta (97 ilmoitusta) ja torstai 12. marraskuuta (87 ilmoitusta).
+
+### Ilmoituksen julkaisupäivä
+
+{{< report-details "Ilmoitusten julkaisupäivät" >}}
+
+| Päivä | Määrä |
+| --- | ---: |
+| sunnuntai 1. marraskuuta | 2 |
+| maanantai 2. marraskuuta | 88 |
+| tiistai 3. marraskuuta | 40 |
+| keskiviikko 4. marraskuuta | 32 |
+| torstai 5. marraskuuta | 43 |
+| perjantai 6. marraskuuta | 40 |
+| lauantai 7. marraskuuta | 2 |
+| maanantai 9. marraskuuta | 14 |
+| tiistai 10. marraskuuta | 40 |
+| keskiviikko 11. marraskuuta | 56 |
+| torstai 12. marraskuuta | 42 |
+| perjantai 13. marraskuuta | 40 |
+| maanantai 16. marraskuuta | 32 |
+| tiistai 17. marraskuuta | 33 |
+| keskiviikko 18. marraskuuta | 32 |
+| torstai 19. marraskuuta | 8 |
+| perjantai 20. marraskuuta | 25 |
+| maanantai 23. marraskuuta | 36 |
+| tiistai 24. marraskuuta | 21 |
+| keskiviikko 25. marraskuuta | 11 |
+| torstai 26. marraskuuta | 14 |
+| perjantai 27. marraskuuta | 18 |
+| Muu tai tuntematon päivä | 212 |
+
+{{< /report-details >}}
+
+
+
+## Miten raportista on hyötyä työnhaussa?
+
+Aloita omasta alastasi, ota lähikunnat mukaan hakuun ja lue jokaisen ilmoituksen kielivaatimukset erikseen. Jos etsit englanninkielistä työtä, tarkista ilmoituksen kielen lisäksi työn vaatimukset. Raportti katsoo menneisiin ilmoituksiin: ajantasainen tilanne ja hakuaika kannattaa aina tarkistaa alkuperäisestä ilmoituksesta.

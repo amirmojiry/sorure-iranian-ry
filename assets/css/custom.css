@@ -1,4 +1,34 @@
 /* Sorure Iranian ry: accessible public visual layer over Blowfish */
+/* November jobs report: lightweight charts rendered without external scripts. */
+.jobs-chart{margin:2rem 0!important;padding:clamp(1rem,3vw,1.8rem);border:1px solid #a7c7c6;border-radius:20px;background:#f1f8f8;color:#143541;overflow:hidden}
+.jobs-chart figcaption{font-size:1.15rem;line-height:1.7;margin-bottom:1.3rem!important;color:inherit!important;text-align:start!important}
+.jobs-chart .jobs-note{font-size:.9rem;line-height:1.85;margin:1.3rem 0 0!important;color:inherit}
+.jobs-bars{display:grid;gap:1rem}
+.jobs-bar-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem 1rem;align-items:baseline;font-size:1rem}
+.jobs-bar-row strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.jobs-chart small{font-size:.875rem;font-weight:400}
+.jobs-track{grid-column:1/-1;height:.7rem;border-radius:9px;background:#d7e8e8;overflow:hidden}
+.jobs-track>span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#12525e,#208d92)}
+.jobs-track>span.jobs-other{background:#687e8b}
+.jobs-map{display:block;width:100%;max-width:520px;margin:auto;font-family:inherit;color:#143541}
+.jobs-city{font-size:18px;font-weight:750;fill:currentColor}
+.jobs-city-count{font-size:20px;font-weight:800;fill:currentColor}
+.jobs-north{font-size:14px;fill:currentColor}
+.jobs-city-list{list-style:none!important;padding:0!important;margin:1rem 0!important;display:grid;gap:.55rem}
+.jobs-city-list li{display:flex;justify-content:space-between;gap:1rem;margin:0!important;padding:.5rem 0;border-bottom:1px solid #bcd5d5;font-size:1rem}
+.jobs-details{margin:1.5rem 0;padding:1rem;border:1px solid #99b5b5;border-radius:12px;overflow-x:auto}
+.jobs-details summary{cursor:pointer;font-size:1rem;font-weight:700;line-height:1.8}
+.jobs-details summary:focus-visible{outline:2px solid #16828b;outline-offset:5px}
+.jobs-details table{min-width:320px;width:100%;border-collapse:collapse}
+.jobs-details table th,.jobs-details table td{padding:.6rem .65rem!important;text-align:start}
+.jobs-details table th:not(:first-child),.jobs-details table td:not(:first-child){white-space:nowrap;text-align:end}
+.dark .jobs-chart{background:#153942;color:#edf7f7;border-color:#42717a}
+.dark .jobs-map{color:#edf7f7}
+.dark .jobs-track{background:#365760}
+.dark .jobs-track>span{background:#5fc1c5}
+.dark .jobs-track>span.jobs-other{background:#a2b3c2}
+.dark .jobs-city-list li{border-color:#42717a}
+@media(max-width:420px){.jobs-bar-row{gap:.35rem .5rem}.jobs-bar-row strong small{display:block;text-align:end}.jobs-chart{padding:1rem}.jobs-city-list small{display:block;text-align:end}}
 :root { --sr-ink:#143541; --sr-teal:#146c75; --sr-jade:#80a8a0; --sr-sand:#ffead0; --sr-coral:#df8661; --sr-muted:#657b82; --sr-radius:20px; }
 /* Vazirmatn is bundled by Hugo from the pinned upstream font at build time.
    It is served from this GitHub Pages site, not a third-party font CDN. */

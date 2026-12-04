@@ -1,9 +1,9 @@
 ---
-title: "Job advertisements published in November 2026"
-description: "881 vacancies the association published from 31 October to 30 November 2026, by language, place, field and employer."
+title: "Vaasa jobs report, November 2026"
+description: "What do 881 job ads tell us? Explore the places, fields and language requirements behind the vacancies shared in our association group."
 date: "2026-12-02T01:00:00+02:00"
 publishDate: "2026-12-02T01:00:00+02:00"
-lastmod: "2026-12-02T01:00:00+02:00"
+lastmod: "2026-12-04T10:00:00+02:00"
 showDate: false
 showAuthor: false
 showReadingTime: false
@@ -13,77 +13,45 @@ blogcategories: ["association-updates"]
 blogtags: ["jobs", "vaasa", "iranian-community"]
 ---
 
-From **18:00 on 31 October 2026** to **18:00 on 30 November 2026**, Helsinki time, the association published **881 reviewed vacancies** in its group. This is not every opening in the region. It counts only advertisements whose delivery to the group was confirmed.
+Looking for work in and around Vaasa? Two questions often come first: where are the opportunities, and which languages do they require? Here we take a closer look at **881 reviewed job advertisements** shared in our association group, with a visual guide to the places, fields and languages behind them.
 
-The 30 November figure stops at 18:00, not at the end of that day. A day missing from a table had no confirmed delivery inside this window.
+**At a glance:** almost two thirds of the ads were in Vaasa. Industry and engineering was the largest named field, with 250 ads, while 78 ads required English only. These figures describe what we shared in the group, rather than the whole regional job market.
 
-The places used to find these advertisements are listed in [Where to look for work in and around Vaasa](https://amirmojiry.github.io/sorure-iranian-ry/en/blog/vaasa-job-search-sites-2026/).
+The reporting window runs from **18:00 on 31 October 2026** to **18:00 on 30 November 2026**, Helsinki time. Only advertisements with confirmed delivery to the group are counted.
 
-## Two dates for one advertisement
+Ready to start looking? See our guide to [where to look for work in and around Vaasa](../vaasa-job-search-sites-2026/).
 
-Each advertisement is counted once by the **date it was sent to the group** and once by the **advertisement's own publication date**. Both totals are 881. If the advertisement's publication date falls outside this window, or is missing, it is counted under "Other or unknown dates". That line is 212 advertisements.
+## Where were the opportunities, and in which fields?
 
-### Sent to the group
+{{< jobs-report "map" >}}
 
-| Day | Count |
-| --- | ---: |
-| Sunday 1 November | 8 |
-| Monday 2 November | 18 |
-| Tuesday 3 November | 97 |
-| Wednesday 4 November | 75 |
-| Thursday 5 November | 53 |
-| Friday 6 November | 48 |
-| Saturday 7 November | 37 |
-| Sunday 8 November | 2 |
-| Tuesday 10 November | 43 |
-| Wednesday 11 November | 8 |
-| Thursday 12 November | 87 |
-| Friday 13 November | 7 |
-| Saturday 14 November | 57 |
-| Sunday 15 November | 38 |
-| Tuesday 17 November | 24 |
-| Wednesday 18 November | 46 |
-| Thursday 19 November | 41 |
-| Friday 20 November | 34 |
-| Saturday 21 November | 32 |
-| Sunday 22 November | 9 |
-| Tuesday 24 November | 33 |
-| Thursday 26 November | 15 |
-| Friday 27 November | 37 |
-| Saturday 28 November | 30 |
-| Monday 30 November | 2 |
+The report shows the four most frequent municipalities under their original names. 569 advertisements were in Vaasa (64.6%), 52 in Seinäjoki (5.9%), 48 in Mustasaari (5.4%) and 36 in Pietarsaari (4.1%). The other 176 confirmed advertisements were in other municipalities in the same area and are not on these four lines.
 
-The busiest sending days were Tuesday 3 November, with 97 advertisements, and Thursday 12 November, with 87.
+Among the named fields, industry and engineering led with 250 ads, followed by health and care with 119. Another 221 ads fall under “Other”, so the first few categories do not capture every kind of opportunity.
 
-### Advertisement publication date
+{{< jobs-report "fields" >}}
 
-| Day | Count |
-| --- | ---: |
-| Sunday 1 November | 2 |
-| Monday 2 November | 88 |
-| Tuesday 3 November | 40 |
-| Wednesday 4 November | 32 |
-| Thursday 5 November | 43 |
-| Friday 6 November | 40 |
-| Saturday 7 November | 2 |
-| Monday 9 November | 14 |
-| Tuesday 10 November | 40 |
-| Wednesday 11 November | 56 |
-| Thursday 12 November | 42 |
-| Friday 13 November | 40 |
-| Monday 16 November | 32 |
-| Tuesday 17 November | 33 |
-| Wednesday 18 November | 32 |
-| Thursday 19 November | 8 |
-| Friday 20 November | 25 |
-| Monday 23 November | 36 |
-| Tuesday 24 November | 21 |
-| Wednesday 25 November | 11 |
-| Thursday 26 November | 14 |
-| Friday 27 November | 18 |
-| Other or unknown dates | 212 |
+{{< report-details "Detailed field breakdown" >}}
 
-## Language
+| Field | Count | Share |
+| --- | ---: | ---: |
+| Industry and engineering | 250 | 28.4% |
+| Health and care | 119 | 13.5% |
+| Sales and customer service | 75 | 8.5% |
+| Education | 59 | 6.7% |
+| Administration and finance | 46 | 5.2% |
+| Transport and warehousing | 34 | 3.9% |
+| Restaurants and tourism | 32 | 3.6% |
+| Cleaning and services | 23 | 2.6% |
+| Information technology | 22 | 2.5% |
+| Other | 221 | 25.1% |
+
+{{< /report-details >}}
+## Which languages did the jobs require?
+
+Language requirements are a useful place to start narrowing your search. In this collection, 78 ads required English only. But an advertisement written in English does not, by itself, mean the job can be done in English alone.
+
+{{< jobs-report "languages" >}}
 
 The language a job requires is separate from the language of the advertisement. Percentages use all 881 advertisements as the denominator.
 
@@ -91,9 +59,13 @@ In the four explicit groups, 265 advertisements asked for Finnish only (30.1%), 
 
 The advertisement's own language is separate. 695 advertisements were in Finnish (78.9%), 132 in Swedish (15.0%) and 132 in English (15.0%). A bilingual advertisement is counted under each of its languages, so these three lines add up to more than 881.
 
-## Employers
+## Which employer names appeared most often?
+
+Among the recorded names, Pohjanmaan hyvinvointialue led with 56 ads. Health organisations, industrial companies and recruitment agencies also appear in the list. Use it to find names to follow up; advertisement counts do not tell us how many people were hired.
 
 Only names with at least five confirmed advertisements are listed. The name is the exact form written on the advertisement. Where one organisation appeared under two different spellings, this table leaves them separate and does not add the counts together.
+
+{{< report-details "Full employer list" >}}
 
 | Employer | Count | Share |
 | --- | ---: | ---: |
@@ -130,19 +102,84 @@ Only names with at least five confirmed advertisements are listed. The name is t
 | Worker Henkilöstöratkaisut | 5 | 0.6% |
 | YES Your Excellent Staff Oy | 5 | 0.6% |
 
-## Place and field
+{{< /report-details >}}
 
-The report shows the four most frequent municipalities under their original names. 569 advertisements were in Vaasa (64.6%), 52 in Seinäjoki (5.9%), 48 in Mustasaari (5.4%) and 36 in Pietarsaari (4.1%). The other 176 confirmed advertisements were in other municipalities in the same area and are not on these four lines.
+## When did the ads reach the group?
 
-| Field | Count | Share |
-| --- | ---: | ---: |
-| Industry and engineering | 250 | 28.4% |
-| Health and care | 119 | 13.5% |
-| Sales and customer service | 75 | 8.5% |
-| Education | 59 | 6.7% |
-| Administration and finance | 46 | 5.2% |
-| Transport and warehousing | 34 | 3.9% |
-| Restaurants and tourism | 32 | 3.6% |
-| Cleaning and services | 23 | 2.6% |
-| Information technology | 22 | 2.5% |
-| Other | 221 | 25.1% |
+Each advertisement is counted once by the **date it was sent to the group** and once by the **advertisement's own publication date**. Both totals are 881. If the advertisement's publication date falls outside this window, or is missing, it is counted under "Other or unknown dates". That line is 212 advertisements.
+
+Days absent from the sharing table had no confirmed delivery during this window. The count for 30 November ends at 18:00, rather than at midnight.
+
+### Sent to the group
+
+{{< report-details "Full daily sharing table" >}}
+
+| Day | Count |
+| --- | ---: |
+| Sunday 1 November | 8 |
+| Monday 2 November | 18 |
+| Tuesday 3 November | 97 |
+| Wednesday 4 November | 75 |
+| Thursday 5 November | 53 |
+| Friday 6 November | 48 |
+| Saturday 7 November | 37 |
+| Sunday 8 November | 2 |
+| Tuesday 10 November | 43 |
+| Wednesday 11 November | 8 |
+| Thursday 12 November | 87 |
+| Friday 13 November | 7 |
+| Saturday 14 November | 57 |
+| Sunday 15 November | 38 |
+| Tuesday 17 November | 24 |
+| Wednesday 18 November | 46 |
+| Thursday 19 November | 41 |
+| Friday 20 November | 34 |
+| Saturday 21 November | 32 |
+| Sunday 22 November | 9 |
+| Tuesday 24 November | 33 |
+| Thursday 26 November | 15 |
+| Friday 27 November | 37 |
+| Saturday 28 November | 30 |
+| Monday 30 November | 2 |
+
+{{< /report-details >}}
+
+The busiest sending days were Tuesday 3 November, with 97 advertisements, and Thursday 12 November, with 87.
+
+### Advertisement publication date
+
+{{< report-details "Advertisement publication dates" >}}
+
+| Day | Count |
+| --- | ---: |
+| Sunday 1 November | 2 |
+| Monday 2 November | 88 |
+| Tuesday 3 November | 40 |
+| Wednesday 4 November | 32 |
+| Thursday 5 November | 43 |
+| Friday 6 November | 40 |
+| Saturday 7 November | 2 |
+| Monday 9 November | 14 |
+| Tuesday 10 November | 40 |
+| Wednesday 11 November | 56 |
+| Thursday 12 November | 42 |
+| Friday 13 November | 40 |
+| Monday 16 November | 32 |
+| Tuesday 17 November | 33 |
+| Wednesday 18 November | 32 |
+| Thursday 19 November | 8 |
+| Friday 20 November | 25 |
+| Monday 23 November | 36 |
+| Tuesday 24 November | 21 |
+| Wednesday 25 November | 11 |
+| Thursday 26 November | 14 |
+| Friday 27 November | 18 |
+| Other or unknown dates | 212 |
+
+{{< /report-details >}}
+
+
+
+## How can you use this report?
+
+Start with your field, include nearby municipalities in your search, and check each advertisement’s language requirements. If you are looking for work in English, read the job requirements as well as the language of the ad. This is a look back at past advertisements; check each original listing for current availability and application deadlines.
