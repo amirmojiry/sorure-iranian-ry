@@ -12,7 +12,7 @@
       {{ else }}
         <span class="sorure-event-card-symbol">{{ $.Params.symbol | default "✺" }}</span>
       {{ end }}
-      <span class="sorure-event-card-year">{{ .Params.event_year }}</span>
+      {{ with .Params.event_year }}<span class="sorure-event-card-year">{{ . }}</span>{{ end }}
     </div>
   </a>
   <div class="sorure-event-card-content">

@@ -10,6 +10,7 @@ event_year: "2026"
 event_type: "culture"
 symbol: "✦"
 publication_label: "19. marraskuuta 2026"
+cover_image: "img/blog/persian-language-standing-vaasa-library-2026.svg"
 ---
 
 Suomi ja ruotsi ovat luonnollisesti vahvasti edustettuina [Vaasan kaupunginkirjaston Finna-luettelossa](https://vaasankirjasto.finna.fi/), mutta aineistojen kielisuodatin kertoo myös laajemmasta kielellisestä moninaisuudesta.

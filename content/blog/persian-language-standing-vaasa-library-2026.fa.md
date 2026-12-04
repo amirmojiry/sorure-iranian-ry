@@ -10,6 +10,7 @@ event_year: "2026"
 event_type: "culture"
 symbol: "✦"
 publication_label: "۱۹ نوامبر ۲۰۲۶"
+cover_image: "img/blog/persian-language-standing-vaasa-library-2026.svg"
 ---
 
 وقتی به کتابخانهٔ شهری واسا فکر می‌کنیم، طبیعی است که فنلاندی و سوئدی را زبان‌های اصلی مجموعه بدانیم. اما [کاتالوگ کتابخانه واسا در سامانهٔ Finna](https://vaasankirjasto.finna.fi/) تصویر گسترده‌تری از تنوع زبانی منابع ثبت‌شده نشان می‌دهد: از انگلیسی و عربی گرفته تا فارسی، کردی، ترکی و ده‌ها زبان و دستهٔ زبانی دیگر.

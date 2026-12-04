@@ -11,6 +11,7 @@ showWordCount: false
 publication_label: "۲ دسامبر ۲۰۲۶"
 blogcategories: ["association-updates"]
 blogtags: ["jobs", "vaasa", "iranian-community"]
+cover_image: "img/blog/vaasa-jobs-november-2026.svg"
 ---
 
 اگر در واسا و اطرافش دنبال کار می‌گردید، احتمالاً دو سؤال برایتان آشناست: بیشتر فرصت‌ها کجاست و چه زبانی می‌خواهند؟ در این گزارش، نگاهی می‌اندازیم به **۸۸۱ آگهی بررسی‌شده** که در گروه انجمن به اشتراک گذاشتیم؛ از شهرها و حوزه‌های پرتکرار تا زبان مورد نیاز کار.

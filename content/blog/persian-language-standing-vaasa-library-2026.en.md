@@ -10,6 +10,7 @@ event_year: "2026"
 event_type: "culture"
 symbol: "✦"
 publication_label: "19 November 2026"
+cover_image: "img/blog/persian-language-standing-vaasa-library-2026.svg"
 ---
 
 Finnish and Swedish dominate the [Vaasa City Library catalogue in Finna](https://vaasankirjasto.finna.fi/), but the language filter also highlights a wide range of other languages. Persian occupies a notable position in that list.

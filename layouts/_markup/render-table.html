@@ -1,0 +1,9 @@
+{{- $label := "Table; scroll horizontally to see all columns" -}}
+{{- if eq .Page.Lang "fa" -}}{{- $label = "جدول؛ برای دیدن همهٔ ستون‌ها افقی پیمایش کنید" -}}
+{{- else if eq .Page.Lang "fi" -}}{{- $label = "Taulukko; vieritä vaakasuunnassa nähdäksesi kaikki sarakkeet" -}}{{- end -}}
+<div class="sorure-table-scroll" role="region" tabindex="0" aria-label="{{ $label }}">
+  <table class="sorure-content-table">
+    <thead>{{ range .THead }}<tr>{{ range . }}<th scope="col"{{ with .Alignment }} style="text-align:{{ . }}"{{ end }}>{{ .Text }}</th>{{ end }}</tr>{{ end }}</thead>
+    <tbody>{{ range .TBody }}<tr>{{ range . }}<td{{ with .Alignment }} style="text-align:{{ . }}"{{ end }}>{{ .Text }}</td>{{ end }}</tr>{{ end }}</tbody>
+  </table>
+</div>
