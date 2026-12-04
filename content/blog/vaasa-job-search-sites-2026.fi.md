@@ -11,6 +11,7 @@ showWordCount: false
 publication_label: "2. joulukuuta 2026"
 blogcategories: ["community-stories"]
 blogtags: ["jobs", "vaasa", "iranian-community", "local-talents"]
+cover_image: "img/blog/vaasa-job-search-sites-2026.svg"
 ---
 
 Yksi sivusto ei riitä, kun etsii töitä Vaasasta. Ilmoitukset ovat hajallaan yleisillä työpaikkasivustoilla, henkilöstöpalveluyrityksissä ja työnantajien omilla urasivuilla. Tämä opas kokoaa paikat, joista Vaasan ja lähikuntien töitä kannattaa etsiä käsin.

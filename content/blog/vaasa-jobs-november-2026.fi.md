@@ -11,6 +11,7 @@ showWordCount: false
 publication_label: "2. joulukuuta 2026"
 blogcategories: ["association-updates"]
 blogtags: ["jobs", "vaasa", "iranian-community"]
+cover_image: "img/blog/vaasa-jobs-november-2026.svg"
 ---
 
 Etsitkö töitä Vaasasta tai lähikunnista? Usein ensimmäiset kysymykset ovat samat: missä paikkoja on ja mitä kieliä niissä tarvitaan? Tässä raportissa katsomme tarkemmin **881 tarkistettua työpaikkailmoitusta**, jotka jaoimme yhdistyksen ryhmässä. Kartta ja kaaviot auttavat hahmottamaan paikkoja, aloja ja kielivaatimuksia.

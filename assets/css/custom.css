@@ -1,4 +1,28 @@
 /* Sorure Iranian ry: accessible public visual layer over Blowfish */
+/* Shared reading styles: visible links and readable, scrollable data tables. */
+:root{--sr-link:#116772;--sr-link-hover:#094b54;--sr-link-line:#76aaa9;--sr-link-wash:#e5f2ee;--sr-table-border:#c9dcda;--sr-table-head:#e1eeeb;--sr-table-row:#f3f8f6;--sr-table-hover:#e3f1ed;--sr-table-ink:#173f48}
+html.dark{--sr-link:#95ded6;--sr-link-hover:#cefff5;--sr-link-line:#609c98;--sr-link-wash:#284b50;--sr-table-border:#42616b;--sr-table-head:#2c4e57;--sr-table-row:#233e47;--sr-table-hover:#315761;--sr-table-ink:#e7f3ef}
+:where(.sorure-event-article-body,.article-content,.sorure-about-intro,.sorure-archive-intro,.sorure-contact-card) a:not(:has(img)):not(.anchor):not(.sorure-btn):not(.sorure-book-catalog-link):not(.sorure-taxonomy-category):not(.sorure-taxonomy-tag){color:var(--sr-link);text-decoration-line:underline;text-decoration-color:var(--sr-link-line);text-decoration-thickness:1.5px;text-underline-offset:.22em;text-decoration-skip-ink:auto;border-radius:3px;overflow-wrap:anywhere;transition:color .15s,background-color .15s,text-decoration-color .15s}
+:where(.sorure-event-article-body,.article-content,.sorure-about-intro,.sorure-archive-intro,.sorure-contact-card) a:not(:has(img)):not(.anchor):not(.sorure-btn):not(.sorure-book-catalog-link):hover{color:var(--sr-link-hover);background-color:var(--sr-link-wash);text-decoration-color:currentColor}
+#main-content a:focus-visible{outline:3px solid var(--sr-link);outline-offset:4px;border-radius:3px}
+.sorure-table-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--sr-table-border);border-radius:14px;margin:1.6rem 0 2rem;box-shadow:0 6px 20px #163b4108;scrollbar-color:#78a9a4 transparent;scrollbar-width:thin}
+.sorure-table-scroll:focus-visible{outline:3px solid var(--sr-link);outline-offset:4px}
+.sorure-table-scroll .sorure-content-table{display:table;width:100%;border-collapse:collapse;border-spacing:0;margin:0;font-size:1rem;line-height:1.7;color:var(--sr-table-ink)}
+.sorure-content-table th,.sorure-content-table td{padding:.85rem 1rem;text-align:start;vertical-align:top;min-width:5rem;border-bottom:1px solid var(--sr-table-border);font-variant-numeric:tabular-nums}
+.sorure-content-table thead th{background:var(--sr-table-head);color:var(--sr-table-ink);font-weight:750;line-height:1.7}
+.sorure-content-table tbody tr:nth-child(even){background:var(--sr-table-row)}
+.sorure-content-table tbody tr:hover{background:var(--sr-table-hover)}
+.sorure-content-table tbody tr:last-child td{border-bottom:0}
+.sorure-content-table td+td,.sorure-content-table th+th{border-inline-start:1px solid var(--sr-table-border)}
+.sorure-event-article-body :is(.sorure-books-scroll,.sorure-language-scroll){border-color:var(--sr-table-border);border-radius:14px}
+.sorure-event-article-body :is(.sorure-books-table,.sorure-language-table){display:table;font-size:1rem;color:var(--sr-table-ink)}
+.sorure-event-article-body :is(.sorure-books-table,.sorure-language-table) :is(th,td){padding:.8rem 1rem;border-bottom-color:var(--sr-table-border)}
+.sorure-event-article-body :is(.sorure-books-table,.sorure-language-table) th{background:var(--sr-table-head);color:var(--sr-table-ink)}
+.sorure-event-article-body :is(.sorure-books-table,.sorure-language-table) tbody tr:nth-child(even):not(.sorure-language-persian):not(.sorure-language-iran){background:var(--sr-table-row)}
+.sorure-event-article-body :is(.sorure-books-table,.sorure-language-table) tbody tr:hover{background:var(--sr-table-hover)}
+.jobs-details .sorure-table-scroll{margin:1rem 0 .25rem}
+@media(max-width:600px){.sorure-content-table th,.sorure-content-table td{padding:.7rem .8rem}.sorure-table-scroll{border-radius:10px}}
+@media(prefers-reduced-motion:reduce){#main-content a{transition:none!important}}
 /* November jobs report: lightweight charts rendered without external scripts. */
 .jobs-chart{margin:2rem 0!important;padding:clamp(1rem,3vw,1.8rem);border:1px solid #a7c7c6;border-radius:20px;background:#f1f8f8;color:#143541;overflow:hidden}
 .jobs-chart figcaption{font-size:1.15rem;line-height:1.7;margin-bottom:1.3rem!important;color:inherit!important;text-align:start!important}

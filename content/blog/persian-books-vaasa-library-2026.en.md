@@ -10,6 +10,7 @@ event_year: "2026"
 event_type: "culture"
 symbol: "✦"
 publication_label: "19 November 2026 (updated 20 November)"
+cover_image: "img/blog/persian-books-vaasa-library-2026.svg"
 ---
 
 Sorure Iranian ry has compiled a searchable index of **315 Persian and related catalogue records** from [Vaasa City Library’s Finna catalogue](https://vaasankirjasto.finna.fi/): **311 items** classified under Persian (`fas`) and **four music CDs** classified under the broader label Iranian languages (`ira`). It covers printed books, audiobooks, music, audio recordings and DVDs. Click any catalogue title to open its Finna record.

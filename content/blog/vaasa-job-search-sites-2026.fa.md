@@ -11,6 +11,7 @@ showWordCount: false
 publication_label: "۲ دسامبر ۲۰۲۶"
 blogcategories: ["community-stories"]
 blogtags: ["jobs", "vaasa", "iranian-community", "local-talents"]
+cover_image: "img/blog/vaasa-job-search-sites-2026.svg"
 ---
 
 برای پیدا کردن کار در واسا، یک سایت کافی نیست. آگهی‌ها بین کاریابی‌های عمومی، شرکت‌های جذب نیرو و صفحهٔ استخدام خود کارفرماها پخش شده‌اند. این راهنما همان جاهایی را جمع کرده که برای جست‌وجوی دستی در واسا و شهرداری‌های اطراف به کار می‌آیند.

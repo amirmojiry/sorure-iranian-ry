@@ -11,6 +11,7 @@ showWordCount: false
 publication_label: "2 December 2026"
 blogcategories: ["community-stories"]
 blogtags: ["jobs", "vaasa", "iranian-community", "local-talents"]
+cover_image: "img/blog/vaasa-job-search-sites-2026.svg"
 ---
 
 One website is not enough when you are looking for work in Vaasa. Vacancies are spread across public job boards, staffing agencies and employers' own career pages. This guide collects the places that are useful for a manual search in Vaasa and the surrounding municipalities.

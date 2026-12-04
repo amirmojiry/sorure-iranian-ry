@@ -11,6 +11,7 @@ event_type: "community"
 symbol: "✳"
 event_date_label: "17. marraskuuta 2026"
 publication_label: "17. marraskuuta 2026"
+cover_image: "img/blog/vaasa-cultural-environmental-ideas-call-2027.svg"
 ---
 
 **Onko sinulla idea taidenäyttelystä, yhteisöllisestä työpajasta, kulttuuritapahtumasta tai ympäristöteosta Vaasassa?** Sorure Iranian ry kutsuu vaasalaisia ja yhteisön jäseniä ehdottamaan ideoita, joita voisimme suunnitella ja toteuttaa yhdessä yhdistyksen kautta vuonna 2027.

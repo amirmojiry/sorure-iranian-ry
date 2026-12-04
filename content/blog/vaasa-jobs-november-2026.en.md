@@ -11,6 +11,7 @@ showWordCount: false
 publication_label: "2 December 2026"
 blogcategories: ["association-updates"]
 blogtags: ["jobs", "vaasa", "iranian-community"]
+cover_image: "img/blog/vaasa-jobs-november-2026.svg"
 ---
 
 Looking for work in and around Vaasa? Two questions often come first: where are the opportunities, and which languages do they require? Here we take a closer look at **881 reviewed job advertisements** shared in our association group, with a visual guide to the places, fields and languages behind them.

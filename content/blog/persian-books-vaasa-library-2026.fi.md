@@ -10,6 +10,7 @@ event_year: "2026"
 event_type: "culture"
 symbol: "✦"
 publication_label: "19. marraskuuta 2026 (päivitetty 20.11.)"
+cover_image: "img/blog/persian-books-vaasa-library-2026.svg"
 ---
 
 Sorure Iranian ry on koonnut [Vaasan kaupunginkirjaston Finna-palvelusta](https://vaasankirjasto.finna.fi/) haettavan luettelon **315 persiaan liittyvästä tietueesta**: **311 aineistoa** on luokiteltu persiankieliseksi (`fas`) ja **neljä musiikki-CD:tä** laajempaan iranilaisten kielten ryhmään (`ira`). Mukana on kirjoja, äänikirjoja, musiikkia, äänitteitä ja DVD-elokuvia. Luettelon alkuperäinen nimeke vie suoraan Finna-tietueeseen.
