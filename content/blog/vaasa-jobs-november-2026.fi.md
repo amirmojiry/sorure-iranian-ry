@@ -3,7 +3,7 @@ title: "Vaasan työpaikkaraportti, marraskuu 2026"
 description: "Mitä 881 työpaikkailmoitusta kertovat? Katso kartalta ja kaavioista, missä töitä oli tarjolla, millä aloilla ja millä kielivaatimuksilla."
 date: "2026-12-02T01:00:00+02:00"
 publishDate: "2026-12-02T01:00:00+02:00"
-lastmod: "2026-12-04T10:00:00+02:00"
+lastmod: "2026-12-06T00:00:00+02:00"
 showDate: false
 showAuthor: false
 showReadingTime: false
@@ -16,7 +16,7 @@ cover_image: "img/blog/vaasa-jobs-november-2026.svg"
 
 Etsitkö töitä Vaasasta tai lähikunnista? Usein ensimmäiset kysymykset ovat samat: missä paikkoja on ja mitä kieliä niissä tarvitaan? Tässä raportissa katsomme tarkemmin **881 tarkistettua työpaikkailmoitusta**, jotka jaoimme yhdistyksen ryhmässä. Kartta ja kaaviot auttavat hahmottamaan paikkoja, aloja ja kielivaatimuksia.
 
-**Yhdellä silmäyksellä:** lähes kaksi kolmasosaa ilmoituksista koski Vaasaa. Teollisuus ja suunnittelu oli suurin nimetty ala 250 ilmoituksella, ja 78 ilmoituksessa vaadittiin vain englantia. Luvut kuvaavat ryhmässämme jaettuja ilmoituksia, eivät koko alueen työmarkkinoita.
+**Yhdellä silmäyksellä:** lähes kaksi kolmasosaa ilmoituksista koski Vaasaa. Teollisuus ja suunnittelu oli suurin nimetty ala 287 ilmoituksella, ja 78 ilmoituksessa vaadittiin vain englantia. Luvut kuvaavat ryhmässämme jaettuja ilmoituksia, eivät koko alueen työmarkkinoita.
 
 Tarkastelujakso on **31.10.2026 kello 18.00–30.11.2026 kello 18.00** Helsingin aikaa. Mukana ovat vain ilmoitukset, joiden lähettäminen ryhmään on vahvistettu.
 
@@ -28,7 +28,9 @@ Kaipaatko apua haun aloittamiseen? Katso myös oppaamme [Mistä etsiä töitä V
 
 Raportti näyttää neljä yleisintä kuntaa niiden alkuperäisillä nimillä. Vaasassa oli 569 ilmoitusta (64,6 %), Seinäjoella 52 (5,9 %), Mustasaaressa 48 (5,4 %) ja Pietarsaaressa 36 (4,1 %). Muut 176 vahvistettua ilmoitusta olivat saman alueen muissa kunnissa, eivätkä ne ole näillä neljällä rivillä.
 
-Nimetyistä aloista teollisuus ja suunnittelu oli suurin 250 ilmoituksella. Seuraavana tuli terveys ja hoiva 119 ilmoituksella. Luokassa ”Muu” on lisäksi 221 ilmoitusta, joten mahdollisuudet eivät rajoitu suurimpiin nimettyihin aloihin.
+Teollisuus ja suunnittelu oli suurin ala 287 ilmoituksella (32,6 %). Seuraavana tuli terveys ja hoiva 136 ilmoituksella (15,4 %). Myös rakentaminen ja maanrakennus erottui 41 ilmoituksella.
+
+**Päivitetty 6. joulukuuta 2026:** Tarkensimme raportin alaluokitusta laajentamalla sen 10 ryhmästä 16 ryhmään ja luokittelimme uudelleen aiemmin ryhmään ”Muu” merkityt ilmoitukset työnimikkeen ja työalan perusteella. Nimettyihin aloihin siirrettiin 140 ilmoitusta, ja ”Muu”-ryhmän osuus pieneni 25,1 prosentista (221 ilmoitusta) 9,2 prosenttiin (81 ilmoitusta). Ilmoitukset, joiden pääasialainen ala jäi epäselväksi tai jotka koskivat useita aloja, jäivät ryhmään ”Muu”. Ilmoitusten kokonaismäärä ja muut tilastojakaumat eivät muuttuneet.
 
 {{< jobs-report "fields" >}}
 
@@ -36,16 +38,22 @@ Nimetyistä aloista teollisuus ja suunnittelu oli suurin 250 ilmoituksella. Seur
 
 | Ala | Määrä | Osuus |
 | --- | ---: | ---: |
-| Teollisuus ja suunnittelu | 250 | 28,4 % |
-| Terveys ja hoiva | 119 | 13,5 % |
-| Myynti ja asiakaspalvelu | 75 | 8,5 % |
+| Teollisuus ja suunnittelu | 287 | 32,6 % |
+| Terveys ja hoiva | 136 | 15,4 % |
+| Myynti ja asiakaspalvelu | 76 | 8,6 % |
 | Koulutus | 59 | 6,7 % |
-| Hallinto ja talous | 46 | 5,2 % |
-| Kuljetus ja varasto | 34 | 3,9 % |
-| Ravintola ja matkailu | 32 | 3,6 % |
-| Siivous ja palvelut | 23 | 2,6 % |
-| Tietotekniikka | 22 | 2,5 % |
-| Muu | 221 | 25,1 % |
+| Hallinto ja talous | 54 | 6,1 % |
+| Rakentaminen ja maanrakennus | 41 | 4,7 % |
+| Kuljetus ja varasto | 36 | 4,1 % |
+| Ravintola ja matkailu | 33 | 3,7 % |
+| Siivous ja palvelut | 24 | 2,7 % |
+| Tietotekniikka | 23 | 2,6 % |
+| Maa- ja metsätalous sekä karjatalous | 8 | 0,9 % |
+| Turvallisuus-, vartiointi- ja pelastuspalvelut | 7 | 0,8 % |
+| Sosiaali- ja julkiset palvelut | 7 | 0,8 % |
+| Kiinteistöjen ja ulkoalueiden ylläpito | 6 | 0,7 % |
+| Kulttuuri, taide, media ja liikunta | 3 | 0,3 % |
+| Muu | 81 | 9,2 % |
 
 {{< /report-details >}}
 ## Mitä kieliä työpaikoissa tarvittiin?

@@ -3,7 +3,7 @@ title: "Vaasa jobs report, November 2026"
 description: "What do 881 job ads tell us? Explore the places, fields and language requirements behind the vacancies shared in our association group."
 date: "2026-12-02T01:00:00+02:00"
 publishDate: "2026-12-02T01:00:00+02:00"
-lastmod: "2026-12-04T10:00:00+02:00"
+lastmod: "2026-12-06T00:00:00+02:00"
 showDate: false
 showAuthor: false
 showReadingTime: false
@@ -16,7 +16,7 @@ cover_image: "img/blog/vaasa-jobs-november-2026.svg"
 
 Looking for work in and around Vaasa? Two questions often come first: where are the opportunities, and which languages do they require? Here we take a closer look at **881 reviewed job advertisements** shared in our association group, with a visual guide to the places, fields and languages behind them.
 
-**At a glance:** almost two thirds of the ads were in Vaasa. Industry and engineering was the largest named field, with 250 ads, while 78 ads required English only. These figures describe what we shared in the group, rather than the whole regional job market.
+**At a glance:** almost two thirds of the ads were in Vaasa. Industry and engineering was the largest named field, with 287 ads, while 78 ads required English only. These figures describe what we shared in the group, rather than the whole regional job market.
 
 The reporting window runs from **18:00 on 31 October 2026** to **18:00 on 30 November 2026**, Helsinki time. Only advertisements with confirmed delivery to the group are counted.
 
@@ -28,7 +28,9 @@ Ready to start looking? See our guide to [where to look for work in and around V
 
 The report shows the four most frequent municipalities under their original names. 569 advertisements were in Vaasa (64.6%), 52 in Seinäjoki (5.9%), 48 in Mustasaari (5.4%) and 36 in Pietarsaari (4.1%). The other 176 confirmed advertisements were in other municipalities in the same area and are not on these four lines.
 
-Among the named fields, industry and engineering led with 250 ads, followed by health and care with 119. Another 221 ads fall under “Other”, so the first few categories do not capture every kind of opportunity.
+Industry and engineering led with 287 ads (32.6%), followed by health and care with 136 (15.4%). Construction and civil engineering was also a notable field, with 41 ads.
+
+**Updated 6 December 2026:** To make the report more informative, we expanded the classification from 10 to 16 groups and reassessed the ads previously recorded as “Other” using their job titles and fields. We assigned 140 ads to named fields, reducing “Other” from 25.1% (221 ads) to 9.2% (81 ads). Ads without a clear primary field or spanning multiple fields remain in “Other”. The total number of ads and all other statistical breakdowns are unchanged.
 
 {{< jobs-report "fields" >}}
 
@@ -36,16 +38,22 @@ Among the named fields, industry and engineering led with 250 ads, followed by h
 
 | Field | Count | Share |
 | --- | ---: | ---: |
-| Industry and engineering | 250 | 28.4% |
-| Health and care | 119 | 13.5% |
-| Sales and customer service | 75 | 8.5% |
+| Industry and engineering | 287 | 32.6% |
+| Health and care | 136 | 15.4% |
+| Sales and customer service | 76 | 8.6% |
 | Education | 59 | 6.7% |
-| Administration and finance | 46 | 5.2% |
-| Transport and warehousing | 34 | 3.9% |
-| Restaurants and tourism | 32 | 3.6% |
-| Cleaning and services | 23 | 2.6% |
-| Information technology | 22 | 2.5% |
-| Other | 221 | 25.1% |
+| Administration and finance | 54 | 6.1% |
+| Construction and civil engineering | 41 | 4.7% |
+| Transport and warehousing | 36 | 4.1% |
+| Restaurants and tourism | 33 | 3.7% |
+| Cleaning and services | 24 | 2.7% |
+| Information technology | 23 | 2.6% |
+| Agriculture, forestry and livestock farming | 8 | 0.9% |
+| Security, protection and rescue services | 7 | 0.8% |
+| Social and public services | 7 | 0.8% |
+| Property and grounds maintenance | 6 | 0.7% |
+| Culture, arts, media and sports | 3 | 0.3% |
+| Other | 81 | 9.2% |
 
 {{< /report-details >}}
 ## Which languages did the jobs require?

@@ -25,14 +25,16 @@
   </ul>
   <p class="jobs-note">{{ $t.mapNote }}</p>
 {{ else }}
-  {{- $values := $d.fields -}}{{- $names := $t.fieldNames -}}{{- $max := 250 -}}
-  {{ if eq $mode "languages" }}{{ $values = $d.requirements }}{{ $names = $t.langNames }}{{ $max = 392 }}{{ end }}
+  {{- $values := $d.fields -}}{{- $names := $t.fieldNames -}}
+  {{ if eq $mode "languages" }}{{ $values = $d.requirements }}{{ $names = $t.langNames }}{{ end }}
+  {{- $max := 1.0 -}}
+  {{- range $values -}}{{ if gt (float .) $max }}{{ $max = float . }}{{ end }}{{- end -}}
   <figcaption><strong>{{ if eq $mode "languages" }}{{ $t.lang }}{{ else }}{{ $t.fields }}{{ end }}</strong></figcaption>
   <div class="jobs-bars">
   {{ range $i, $value := $values }}
     <div class="jobs-bar-row">
       <span>{{ index $names $i }}</span>
-      <strong>{{ $value }} <small dir="ltr">({{ printf "%.1f" (mul (div (float $value) 881) 100) }}%)</small></strong>
+      <strong>{{ $value }} <small dir="ltr">({{ printf "%.1f" (mul (div (float $value) (float $d.total)) 100) }}%)</small></strong>
       <div class="jobs-track" aria-hidden="true"><span style="width:{{ mul (div (float $value) $max) 100 }}%" class="{{ if eq $i (sub (len $values) 1) }}jobs-other{{ end }}"></span></div>
     </div>
   {{ end }}
